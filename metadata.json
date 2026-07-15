@@ -1,0 +1,6 @@
+{
+  "name": "No Escape",
+  "description": "Escape your distractions, not your goals. A premium, high-integrity productivity and focus locker featuring a secure Guardian Unlock System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
